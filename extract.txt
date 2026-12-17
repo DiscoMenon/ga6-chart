@@ -1,0 +1,1 @@
+Open the chart page, click each date button D01-D12, read the exact USD value shown below the chart, and record it as an integer in report.json with the assignment ID shown on the page.
